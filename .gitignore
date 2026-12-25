@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+Yuki-Benchmarks/
+yuki-*/
+lauf.json
+lauf.csv
+lauf.html
+*.log
