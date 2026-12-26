@@ -83,3 +83,7 @@ Yuki vergleicht bereits lokal installierte Ollama-Modelle auf einem Linux-Rechne
 ## License
 
 MIT. Ollama and models have their own licensing terms.
+
+## Development tracking
+
+See [ROADMAP.md](ROADMAP.md) for milestones and [GitHub Actions](https://github.com/SaschaSch1984/nest84-yuki-benchmark/actions) for automated checks. Offline tests deliberately do not contact Ollama or download models.
